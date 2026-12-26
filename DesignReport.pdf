@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 4 0 R /F1 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3249 >>
+stream
+0.07 0.13 0.22 rg 0 704 595 138 re f
+0.5 0.95 0.83 rg BT /F1 10 Tf 44 797 Td (WEEK 02     /     C# WINDOWS FORMS                                     DESIGN REPORT) Tj ET
+1 1 1 rg BT /F1 29 Tf 44 750 Td (Desktop calculator) Tj ET
+0.02 0.4 0.38 rg BT /F1 15 Tf 44 662 Td (01    Interface and input) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 638 Td (The four-column keypad places digits in a familiar order, with arithmetic operators on) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 622 Td (the right. A bright equals button marks the final action. The upper label shows the) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 606 Td (stored value and operator, so the first number stays visible while entering the second.) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 590 Td (The read-only display prevents pasted text. Smaller type accommodates long results.) Tj ET
+0.02 0.4 0.38 rg BT /F1 15 Tf 44 551 Td (02    From a click to a result) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 527 Td (OnButtonClick passes the button caption to Apply. Keyboard shortcuts use the same) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 511 Td (method. Engine.Press updates the current entry, stored number and pending operator.) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 495 Td (Apply then refreshes both labels. For 12 + 8 =, pressing + stores 12. The next digit) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 479 Td (starts a new entry, and equals adds 8 to the stored value and displays 20.) Tj ET
+0.02 0.4 0.38 rg BT /F1 15 Tf 44 440 Td (03    Handling corrections and errors) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 416 Td (The main challenge was distinguishing a change of operator from a new calculation.) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 400 Td (A fresh-entry flag lets a second operator replace the first. Once a second number is) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 384 Td (entered, the next operator evaluates the pair from left to right. C resets everything.) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 368 Td (CE clears only the entry. Backspace removes one digit. Repeated decimal points are) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 352 Td (ignored. Division by zero and overflow clear pending work and show a message.) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 336 Td (Typing a digit starts over. Decimal arithmetic keeps 0.1 + 0.2 equal to 0.3.) Tj ET
+0.02 0.4 0.38 rg BT /F1 15 Tf 44 297 Td (04    Verification) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 273 Td (All 22 automated checks passed using PerformClick on the form and reading the) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 44 257 Td (display label. The tests cover arithmetic, the 16-digit input limit, edits and recovery.) Tj ET
+0.07 0.13 0.22 rg BT /F1 11 Tf 44 218 Td (Input sequence) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 290 218 Td (Expected display) Tj ET
+0.07 0.13 0.22 rg BT /F1 11 Tf 44 200 Td (9 / 4 =) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 290 200 Td (2.25) Tj ET
+0.07 0.13 0.22 rg BT /F1 11 Tf 44 182 Td (2 + 3 x 4 =) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 290 182 Td (20) Tj ET
+0.07 0.13 0.22 rg BT /F1 11 Tf 44 164 Td (8 / 0 =) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 290 164 Td (Cannot divide by zero) Tj ET
+0.07 0.13 0.22 rg BT /F1 11 Tf 44 146 Td (9 + 8 CE 2 =) Tj ET
+0.07 0.13 0.22 rg BT /F0 11 Tf 290 146 Td (11) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3696
+%%EOF
